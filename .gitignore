@@ -42,3 +42,7 @@ mlruns/
 # Operating system
 .DS_Store
 Thumbs.db
+# Pytest cache and test reports
+.pytest_cache/
+.coverage
+htmlcov/
