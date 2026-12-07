@@ -1,0 +1,44 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+
+# Raw and processed datasets
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Model weights
+*.pth
+*.pt
+*.onnx
+*.h5
+*.ckpt
+
+# Logs
+logs/
+*.log
+
+# Experiment tracking
+mlruns/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code and IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
