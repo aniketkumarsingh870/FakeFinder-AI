@@ -1,4 +1,3 @@
-
 # Python cache
 __pycache__/
 *.py[cod]
@@ -18,18 +17,35 @@ data/raw/*
 data/processed/*
 !data/processed/.gitkeep
 
-# Model weights
+# Ignore model weights by default
 *.pth
 *.pt
 *.onnx
 *.h5
 *.ckpt
 
-# Logs
+# Include the two active trained models
+!models/
+!models/audio/
+!models/audio/wavlm/
+!models/audio/wavlm/wavlm_best_classifier.pth
+!models/video/
+!models/video/efficientnet_b0_best.pth
+
+# Dependencies and build output
+node_modules/
+dist/
+
+# Intermediate datasets and extracted features
+dev/
+train/
+eval_batches/
+metadata/
+
+# Generated files
+project_structure.txt
 logs/
 *.log
-
-# Experiment tracking
 mlruns/
 
 # Jupyter
@@ -42,7 +58,8 @@ mlruns/
 # Operating system
 .DS_Store
 Thumbs.db
-# Pytest cache and test reports
+
+# Pytest cache and reports
 .pytest_cache/
 .coverage
 htmlcov/

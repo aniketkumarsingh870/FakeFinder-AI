@@ -1,0 +1,2 @@
+accuracy_percent,balanced_accuracy_percent,precision_percent,fake_recall_percent,f1_percent,roc_auc_percent,test_videos
+95.10204081632652,95.17508687516707,93.33333333333333,96.55172413793103,94.91525423728814,99.00093557872226,490
